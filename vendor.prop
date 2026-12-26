@@ -8,11 +8,12 @@ ro.audio.monitorRotation=true
 # Camera
 persist.vendor.camera.physical.num=4
 
-# Display
+# Radio
+ro.vendor.radio.imei.sv=21
+
+# Surfaceflinger
+debug.sf.frame_rate_multiple_threshold=90
+persist.sys.sf.color_mode=0
 ro.surface_flinger.has_wide_color_display=true
 ro.surface_flinger.set_idle_timer_ms=500
 ro.surface_flinger.set_touch_timer_ms=2000
-ro.surface_flinger.use_smart_90_for_video=true
-
-# Radio
-ro.vendor.radio.imei.sv=21
